@@ -1,0 +1,4 @@
+interface:
+  display_name: "PyTorch 算子性能分析"
+  short_description: "在模型前向中采集 CUDA 耗时，识别瓶颈并生成中文报告"
+  default_prompt: "请用 $pytorch-operator-profiler 统计完整前向中各算子的 GPU 耗时，列出输入和权重参数并生成 Word 报告。"
